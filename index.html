@@ -20,8 +20,8 @@
                 <div class="view-toggle">
                     <button id="reading-mode-btn" class="toggle-btn active" title="View as a booklet">Reading
                         Order</button>
-                    <button id="imposition-mode-btn" class="toggle-btn" title="View printer sheets">Imposition
-                        View</button>
+                    <button id="imposition-mode-btn" class="toggle-btn" title="View pages as printed">Pages as
+                        Printed</button>
                 </div>
                 <label for="pdf-upload" class="btn-primary">
                     Upload PDF
@@ -77,6 +77,11 @@
                     <p>Select your booklet PDF to begin proofreading</p>
                     <span>Imposed A4 Landscape format</span>
                 </div>
+            </div>
+
+            <div id="loading-overlay" class="hidden">
+                <div class="loader"></div>
+                <p>Generating Flipbook...</p>
             </div>
         </main>
 
